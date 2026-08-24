@@ -1,0 +1,23 @@
+# WebSockets
+websockets==12.0
+
+# Kafka
+confluent-kafka==2.3.0
+kafka-python==2.0.2
+
+# PySpark
+pyspark==3.5.1
+delta-spark==3.1.0
+
+# DB & Data Warehouse (for Python scripts to connect if needed)
+psycopg2-binary==2.9.9
+redis==5.0.3
+
+# dbt
+dbt-core==1.7.13
+dbt-postgres==1.7.13
+dbt-duckdb~=1.7.0
+
+# Other
+python-dotenv==1.0.1
+pydantic==2.6.4
