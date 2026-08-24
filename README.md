@@ -25,3 +25,25 @@ Spark Structured Streaming
      |
      v
    DuckDB
+```
+
+## Data
+For this project, I have used free Bitcoin WebSocket data to simulate real-time market data.
+
+The data contains information such as:
+* Trade ID
+* Symbol
+* Price
+* Quantity
+* Timestamp
+* Buyer maker information
+
+## Running the Project
+
+The project uses Docker Compose to run the required services such as Kafka, Zookeeper, Redis, MinIO, PostgreSQL and Airflow.
+
+To start all containers:
+
+```bash
+docker compose up
+```
