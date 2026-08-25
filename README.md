@@ -47,3 +47,9 @@ To start all containers:
 ```bash
 docker compose up
 ```
+
+## Further changes I would like to make:
+* add schema evolution handling
+* add more data quality checks
+* add more market anyaltics (such as 15,30,45 mins VWAP)
+* visual representations of analytical data (e.g. VWAP, OHLVC)
